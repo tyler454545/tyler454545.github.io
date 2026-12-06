@@ -5,6 +5,7 @@ Built as plain HTML/CSS, hosted free on **GitHub Pages**.
 
 | Version | Date | What Changed | By Whom |
 |---------|------------|------------------------------------------------|---------------------------|
+| 3.1 | 2026-12-05 | Instinct audit round: fixed nested anchors in connect.html (Instagram/Facebook, TikTok/RedNote buttons rendered as blobs — index.html rebuilt clean in v3.0); svg max-width safeguard added; bio credential line shortened to &quot;retired Commander, national expert investigator&quot;; &quot;52 United States&quot; corrected to 50; footer version stamp unified across all pages. Birthday date left as-is (intentional). | Instinct (findings) + Kimi |
 | 3.0 | 2026-12-05 | Warm hub redesign after Sean's review: hero name enlarged (~6rem), tagline now just &quot;Songwriter&quot; (no &quot;American singer-songwriter&quot;), warm road-story sub-copy restored, &quot;short version&quot; story teaser back, buttons grouped under warm headings (Watch / Listen / Follow / Say hello). | Sean Creighton (direction) + Kimi |
 | 2.7 | 2026-12-05 | Performances page: stream platforms corrected to Instagram, Facebook, YouTube only (volume.com and sessionslive.com removed — both defunct). | Instinct (findings) + Kimi |
 | 2.6 | 2026-12-05 | Biography: added pandemic-era credential — paid performances on SessionsLive and Volume, and volume.com's dedicated live sound engineer for three sessions. Historical mention, no links (platforms defunct). | Sean Creighton (content) + Kimi |
