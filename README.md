@@ -5,6 +5,8 @@ Built as plain HTML/CSS, hosted free on **GitHub Pages**.
 
 | Version | Date | What Changed | By Whom |
 |---------|------------|------------------------------------------------|---------------------------|
+| 3.0 | 2026-12-05 | Warm hub redesign after Sean's review: hero name enlarged (~6rem), tagline now just &quot;Songwriter&quot; (no &quot;American singer-songwriter&quot;), warm road-story sub-copy restored, &quot;short version&quot; story teaser back, buttons grouped under warm headings (Watch / Listen / Follow / Say hello). | Sean Creighton (direction) + Kimi |
+| 2.7 | 2026-12-05 | Performances page: stream platforms corrected to Instagram, Facebook, YouTube only (volume.com and sessionslive.com removed — both defunct). | Instinct (findings) + Kimi |
 | 2.6 | 2026-12-05 | Biography: added pandemic-era credential — paid performances on SessionsLive and Volume, and volume.com's dedicated live sound engineer for three sessions. Historical mention, no links (platforms defunct). | Sean Creighton (content) + Kimi |
 | 2.5 | 2026-12-05 | RedNote (xiaohongshu) button added to hub and Connect — Sean's China platform profile. | Sean Creighton (link) + Kimi |
 | 2.4 | 2026-12-05 | Volume button removed and biography scrubbed (Sean reports volume.com is also out of business; only Instagram, Facebook, YouTube, TikTok remain as live platforms). | Sean Creighton (report) + Kimi |
