@@ -13,7 +13,7 @@
 html{scroll-behavior:smooth}
 body{
   font-family:'Nunito',ui-rounded,'Segoe UI',system-ui,sans-serif;
-  background:var(--cream);
+  background:linear-gradient(180deg,#FBF3E2 0%,#F6EAD3 60%,#F2E3C8 100%);
   color:var(--ink);
   line-height:1.65;
   font-size:18px;
@@ -23,7 +23,7 @@ body{
 /* Header / nav */
 header.site{
   position:sticky;top:0;z-index:10;
-  background:rgba(250,245,236,.92);
+  background:rgba(251,243,226,.92);
   backdrop-filter:blur(8px);
   border-bottom:1px solid var(--wood-soft);
 }
@@ -124,3 +124,7 @@ footer.site nav a{color:var(--wood);font-weight:700;text-decoration:none;margin:
 .hub-block:first-of-type{margin-top:0}
 
 svg{max-width:100%;height:auto}
+
+.brand-block{font-size:clamp(3rem,11vw,6.2rem) !important;line-height:1.02 !important}
+.brand-block .accent{color:var(--wood)}
+section.hero{padding-top:70px !important}
