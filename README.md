@@ -5,6 +5,13 @@ Built as plain HTML/CSS, hosted free on **GitHub Pages**.
 
 | Version | Date | What Changed | By Whom |
 |---------|------------|------------------------------------------------|---------------------------|
+| 2.6 | 2026-12-05 | Biography: added pandemic-era credential — paid performances on SessionsLive and Volume, and volume.com's dedicated live sound engineer for three sessions. Historical mention, no links (platforms defunct). | Sean Creighton (content) + Kimi |
+| 2.5 | 2026-12-05 | RedNote (xiaohongshu) button added to hub and Connect — Sean's China platform profile. | Sean Creighton (link) + Kimi |
+| 2.4 | 2026-12-05 | Volume button removed and biography scrubbed (Sean reports volume.com is also out of business; only Instagram, Facebook, YouTube, TikTok remain as live platforms). | Sean Creighton (report) + Kimi |
+| 2.3 | 2026-12-05 | Facebook button restored: Sean confirms the seancreighton22 profile is his public music page (songs and travel only). | Sean Creighton (clarification) + Kimi |
+| 2.2 | 2026-12-05 | Instinct audit fixes: LANDR button removed (no public artist page exists); Facebook button removed (link is a personal profile, not a Page); sessionslive.com references scrubbed from Biography (service shut down 2022). | Kimi + Instinct (findings) |
+| 2.1 | 2026-12-05 | Links corrected to Sean's verified list: Instagram/Facebook are @seancreighton22 (not songwriter handle); YouTube uses @seancreightonsongwriter; Volume button added to hub and Connect. | Sean Creighton (links) + Kimi |
+| 2.0 | 2026-12-05 | Homepage rebuilt as one-stop hub: big one-tap grid for YouTube, Spotify, Apple Music, TikTok, Instagram, Facebook, Snapchat, Linktree, LANDR (placeholder link pending Sean's URL), email. Shorts-focused copy on the self-updating window. /home stub now redirects to /. | Sean Creighton (direction) + Kimi |
 | 1.5 | 2026-12-05 | iPad-friendly restructure: full pages duplicated at root (biography.html, performances.html, connect.html); /biography/, /performances/, /connect/ now redirect stubs; images moved to root. Public URLs unchanged. | Kimi |
 | 1.4 | 2026-11-22 | Follower count corrected from 500,000 to 50,000 (Sean's correction). | Sean Creighton (correction) + Kimi |
 | 1.3 | 2026-11-21 | Follower count confirmed and updated: &quot;over 500,000 followers&quot; added to Biography and Home hero. | Sean Creighton (confirmed) + Kimi |
