@@ -112,3 +112,8 @@ footer.site nav a{color:var(--wood);font-weight:700;text-decoration:none;margin:
 .center{text-align:center}
 .hr{height:1px;background:var(--wood-soft);border:0;margin:0}
 .small-links a{color:var(--wood);font-weight:700;text-decoration:none;margin:0 10px;white-space:nowrap}
+
+/* Hub grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.grid .btn{width:100%;justify-content:center;margin:0}
+@media(max-width:520px){.grid{grid-template-columns:1fr 1fr}.grid .btn{padding:14px 10px;font-size:.92rem}}
