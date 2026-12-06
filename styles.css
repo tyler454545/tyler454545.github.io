@@ -128,3 +128,5 @@ svg{max-width:100%;height:auto}
 .brand-block{font-size:clamp(3rem,11vw,6.2rem) !important;line-height:1.02 !important}
 .brand-block .accent{color:var(--wood)}
 section.hero{padding-top:70px !important}
+
+.bio a{color:var(--wood);font-weight:700}
