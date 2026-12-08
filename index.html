@@ -55,6 +55,15 @@ h2{font-size:1.7rem;font-weight:900;margin-bottom:4px}
 .art{display:grid;grid-template-columns:1fr;gap:12px}
 .artimg{aspect-ratio:1/1;background-size:cover;background-position:center;border-radius:18px;box-shadow:0 8px 24px rgba(0,0,0,.4)}.art img{width:100%;border-radius:18px;display:block;box-shadow:0 8px 24px rgba(0,0,0,.4)}
 @media(min-width:640px){.art{grid-template-columns:repeat(2,1fr)}}
+/* albums */
+.albgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:14px}
+.alb{position:relative;display:block;aspect-ratio:1/1;border-radius:16px;overflow:hidden;background:var(--navy2);box-shadow:0 8px 22px rgba(0,0,0,.4);text-decoration:none;transition:transform .15s}
+a.alb:hover{transform:translateY(-4px) rotate(-.6deg)}
+.alb img{width:100%;height:100%;object-fit:cover;display:block}
+.alb .cap{position:absolute;left:0;right:0;bottom:0;padding:30px 10px 10px;font-size:.85rem;font-weight:800;line-height:1.2;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+.albh{font-size:1.15rem;font-weight:900;margin:22px 0 0;color:var(--gold)}
+@media(min-width:640px){.albgrid{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:900px){.albgrid{grid-template-columns:repeat(4,1fr)}}
 /* bio */
 .bio{background:var(--cream);color:#2b2118;border-radius:26px;padding:26px 20px;display:grid;gap:18px}
 .bio h2{color:#b3261e}
@@ -109,6 +118,33 @@ footer .sign{font-size:.8rem;opacity:.8;margin-top:14px;line-height:1.5}
 <a class="lt tree" href="https://linktr.ee/seancreightonsongwriter" target="_blank" rel="noopener"><span class="ic">&#9829;</span>All my links</a>
 <a class="lt mail" href="mailto:seancreightonsongwriter@gmail.com" target="_blank" rel="noopener"><span class="ic">&#9993;</span>Email me</a>
 </div>
+</div>
+</section>
+
+<section id="albums">
+<h2>Albums</h2>
+<p class="lede">The cover art behind the songs. Tap a cover to open it on Apple Music.</p>
+<div class="albgrid">
+<a class="alb" href="https://music.apple.com/us/album/hand-in-mine-acoustic-live-single/6823739123" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/hand-in-mine.jpg" alt="Cover art for Hand in Mine"><span class="cap">Hand in Mine</span></a>
+<a class="alb" href="https://music.apple.com/us/album/open-up-the-gateway-acoustic-live-single/6809586977" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/open-up-the-gateway.jpg" alt="Cover art for Open up the Gateway"><span class="cap">Open up the Gateway</span></a>
+<a class="alb" href="https://music.apple.com/us/album/everybodys-got-a-boss-acoustic-live-single/6809239282" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/everybody-s-got-a-boss.jpg" alt="Cover art for Everybody&#x27;s Got a Boss"><span class="cap">Everybody&#x27;s Got a Boss</span></a>
+<a class="alb" href="https://music.apple.com/us/album/one-winged-angel-acoustic-live-single/6809038920" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/one-winged-angel.jpg" alt="Cover art for One Winged Angel"><span class="cap">One Winged Angel</span></a>
+<a class="alb" href="https://music.apple.com/us/album/its-hard-to-breathe-acoustic-live-single/6808464717" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/it-s-hard-to-breathe.jpg" alt="Cover art for It&#x27;s Hard to Breathe"><span class="cap">It&#x27;s Hard to Breathe</span></a>
+<a class="alb" href="https://music.apple.com/us/album/id-like-to-be-in-the-movies-acoustic-live-single/6808386149" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/i-d-like-to-be-in-the-movies.jpg" alt="Cover art for I&#x27;d Like to Be in the Movies"><span class="cap">I&#x27;d Like to Be in the Movies</span></a>
+<a class="alb" href="https://music.apple.com/us/album/a-friend-like-you-acoustic-live-single/6806674933" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/a-friend-like-you.jpg" alt="Cover art for A Friend Like You"><span class="cap">A Friend Like You</span></a>
+<a class="alb" href="https://music.apple.com/us/album/set-my-spirit-on-fire-acoustic-live-single/6790183200" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/set-my-spirit-on-fire.jpg" alt="Cover art for Set My Spirit on Fire"><span class="cap">Set My Spirit on Fire</span></a>
+<a class="alb" href="https://music.apple.com/us/album/cash-flow-live-single/6789201156" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/cash-flow.jpg" alt="Cover art for Cash Flow"><span class="cap">Cash Flow</span></a>
+<a class="alb" href="https://music.apple.com/us/album/im-in-motion-for-you-acoustic-live-single/6788162252" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/i-m-in-motion-for-you.jpg" alt="Cover art for I&#x27;m in Motion for You"><span class="cap">I&#x27;m in Motion for You</span></a>
+<a class="alb" href="https://music.apple.com/us/album/big-wheels-tons-of-steel-acoustic-live-single/6788156678" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/big-wheels-tons-of-steel.jpg" alt="Cover art for Big Wheels &amp; Tons of Steel"><span class="cap">Big Wheels &amp; Tons of Steel</span></a>
+<a class="alb" href="https://music.apple.com/us/album/the-way-you-do-live-acoustic-single/6787559018" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/the-way-you-do.jpg" alt="Cover art for The Way You Do"><span class="cap">The Way You Do</span></a>
+<a class="alb" href="https://music.apple.com/us/album/dont-have-you-acoustic-live-single/6787739633" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/don-t-have-you.jpg" alt="Cover art for Don&#x27;t Have You"><span class="cap">Don&#x27;t Have You</span></a>
+<a class="alb" href="https://music.apple.com/us/album/we-could-be-good-live-single/6787547968" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/we-could-be-good.jpg" alt="Cover art for We Could Be Good"><span class="cap">We Could Be Good</span></a>
+<a class="alb" href="https://music.apple.com/us/album/miss-my-baby-acoustic-live-single/6787176565" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/miss-my-baby.jpg" alt="Cover art for Miss My Baby"><span class="cap">Miss My Baby</span></a>
+<a class="alb" href="https://music.apple.com/us/album/girl-like-you-acoustic-live-single/6780968984" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/girl-like-you.jpg" alt="Cover art for Girl Like You"><span class="cap">Girl Like You</span></a>
+<a class="alb" href="https://music.apple.com/us/album/ill-be-ready-live-single/6780967968" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/i-ll-be-ready.jpg" alt="Cover art for I&#x27;ll Be Ready"><span class="cap">I&#x27;ll Be Ready</span></a>
+<a class="alb" href="https://music.apple.com/us/album/angel-single/6780960683" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/angel.jpg" alt="Cover art for Angel"><span class="cap">Angel</span></a>
+<a class="alb" href="https://music.apple.com/us/album/silver-ship-live-single/6780969038" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/silver-ship.jpg" alt="Cover art for Silver Ship"><span class="cap">Silver Ship</span></a>
+<a class="alb" href="https://music.apple.com/us/album/hurricane-acoustic-live-single/6769492999" target="_blank" rel="noopener"><img loading="lazy" width="220" height="220" src="/albums/hurricane.jpg" alt="Cover art for Hurricane"><span class="cap">Hurricane</span></a>
 </div>
 </section>
 
